@@ -1,0 +1,17 @@
+# Kubernetes/local environment
+.kube/
+kubeconfig
+*.tmp
+*.log
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets and credentials
+*.key
+*.pem
+*.crt
+secrets/
